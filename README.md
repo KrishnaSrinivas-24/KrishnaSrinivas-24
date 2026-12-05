@@ -27,4 +27,3 @@
 
 <p align="center"><img src="assets/toolkit.svg" width="100%" alt="Toolkit: Python, Java, TypeScript, Kotlin, SQL; multi-agent, tool calling, RAG, evals, Gemini, Claude, Gemma, LangChain, FAISS; FastAPI, PostgreSQL, PostGIS, Redis, Docker, GitHub Actions, Google Cloud"/></p>
 
-<p align="center"><img src="assets/footer.svg" width="100%" alt="योगः कर्मसु कौशलम् · Yoga is skill in action · Bhagavad Gītā 2.50"/></p>
